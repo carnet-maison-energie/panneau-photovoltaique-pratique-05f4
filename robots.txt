@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carnet-maison-energie.github.io/panneau-photovoltaique-pratique-05f4/sitemap.xml
